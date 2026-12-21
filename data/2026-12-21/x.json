@@ -1,0 +1,17 @@
+{
+  "source": "x",
+  "date": "2026-12-21",
+  "captured_at": "2026-12-21T14:46:45.301Z",
+  "status": "degraded",
+  "count": 0,
+  "notes": [
+    "query:start:just launched AI",
+    "query:timeout:search_runtime:just launched AI",
+    "\u001b[32m2026-12-21 14:45:15.502 +00:00\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mtwscrape.db\u001b[0m:\u001b[36mmigrate\u001b[0m:\u001b[36m106\u001b[0m - \u001b[1mRunning migration to v1\u001b[0m | \u001b[32m2026-12-21 14:45:15.506 +00:00\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mtwscrape.db\u001b[0m:\u001b[36mmigrate\u001b[0m:\u001b[36m106\u001b[0m - \u001b[1mRunning migration to v2\u001b[0m | \u001b[32m2026-12-21 14:45:15.510 +00:00\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mtwscrape.db\u001b[0m:\u001b[36mmigrate\u001b[0m:\u001b[36m106\u001b[0m - \u001b[1mRunning migration to v3\u001b[0m",
+    "query:start:built this AI",
+    "query:timeout:search_runtime:built this AI",
+    "\u001b[32m2026-12-21 14:46:00.433 +00:00\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mtwscrape.db\u001b[0m:\u001b[36mmigrate\u001b[0m:\u001b[36m106\u001b[0m - \u001b[1mRunning migration to v1\u001b[0m | \u001b[32m2026-12-21 14:46:00.437 +00:00\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mtwscrape.db\u001b[0m:\u001b[36mmigrate\u001b[0m:\u001b[36m106\u001b[0m - \u001b[1mRunning migration to v2\u001b[0m | \u001b[32m2026-12-21 14:46:00.440 +00:00\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mtwscrape.db\u001b[0m:\u001b[36mmigrate\u001b[0m:\u001b[36m106\u001b[0m - \u001b[1mRunning migration to v3\u001b[0m",
+    "No trustworthy launch-intent tweets found"
+  ],
+  "items": []
+}

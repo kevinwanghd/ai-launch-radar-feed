@@ -1,0 +1,12 @@
+{
+  "source": "producthunt",
+  "date": "2026-12-27",
+  "captured_at": "2026-12-27T12:57:31.163Z",
+  "status": "unavailable",
+  "count": 0,
+  "notes": [
+    "Product Hunt returned HTTP 403.",
+    "reason_code:ph_http_error"
+  ],
+  "items": []
+}
